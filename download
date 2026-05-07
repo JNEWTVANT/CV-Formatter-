@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.docx
+!templates/*.docx
+formatted_cv.docx
+.DS_Store
